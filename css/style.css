@@ -1494,6 +1494,18 @@ button.field-control:disabled { opacity:.51;cursor:default }
 }
 
 
+#boot {
+  z-index: 5000; grid-template-rows: 1fr auto; padding: 8vh 0 13vh;
+  background: linear-gradient(#07182033, #07181980 52%, #031217f5), url(../assets/ink/title.webp) 50% 46% / cover;
+}
+#boot img { max-width: min(74vw, 610px); max-height: 52vh; filter: drop-shadow(0 4px 22px #000b); }
+#boot div { color: #ffedcb; text-align: center; font-size: clamp(16px, 2.2vw, 24px); letter-spacing: .55em; text-indent: .55em; }
+#boot progress { display: block; appearance: none; border: 0; width: min(55vw, 320px); height: 3px; margin: 22px auto 0; background: #ffedcb40; accent-color: #edcf91; }
+#boot progress::-webkit-progress-bar { background: transparent; }
+#boot progress::-webkit-progress-value { background: linear-gradient(90deg, #947041, #ffe6b7); }
+#boot progress::-moz-progress-bar { background: #edcf91; }
+
+
 #ui:has(> :is(.stage-talk,.stage-choice,.dialogue-history)) .hud {
   visibility: hidden;
 }
