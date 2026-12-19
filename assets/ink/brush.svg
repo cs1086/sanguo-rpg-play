@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 70" preserveAspectRatio="none">
+  <defs>
+    <linearGradient id="wash">
+      <stop stop-color="#9e2519"/><stop offset=".32" stop-color="#bb301b"/>
+      <stop offset=".72" stop-color="#ac2114"/><stop offset="1" stop-color="#bc4621" stop-opacity=".55"/>
+    </linearGradient>
+    <filter id="paper" x="-5%" y="-15%" width="110%" height="130%">
+      <feTurbulence baseFrequency=".082 .5" numOctaves="3" result="f"/>
+      <feDisplacementMap in="SourceGraphic" in2="f" scale="6" xChannelSelector="R" yChannelSelector="G"/>
+    </filter>
+  </defs>
+  <g fill="url(#wash)" filter="url(#paper)">
+    <path d="M13 15L63 9 39 8Q125 6 212 7L307 4 272 8 352 9 308 13 366 16 337 19 356 20 337 23 349 24 337 28 372 30 346 33 357 35 341 40 359 41 336 45 353 46 333 50 365 52 308 56 347 57 253 61 292 63 61 65 90 61 14 60 28 57 8 53 21 49 6 47 19 43 10 38 24 36 8 27 29 24 15 21 35 17Z"/>
+    <path d="M32 6L163 3 77 7ZM223 65L308 61 348 63ZM4 21L65 14 30 21ZM304 13L376 10 316 15Z"/>
+  </g>
+</svg>
