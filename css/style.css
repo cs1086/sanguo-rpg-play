@@ -1494,6 +1494,14 @@ button.field-control:disabled { opacity:.51;cursor:default }
   border:3px double #c2a071; box-shadow:0 6px 22px #1a100933;
 }
 .cr-left .cr-preview:active { cursor:grabbing; }
+.cr-options {display:flex;flex-wrap:wrap;align-items:stretch;justify-content:center;gap:8px}
+.cr-options .cr-framing {
+  display:inline-flex;align-items:center;justify-content:center;gap:6px;cursor:pointer;
+  border:1px solid var(--brz-line);border-radius:var(--r);background:#0a272dba;
+  color:var(--brz-hi);padding:6px 12px;font:14px var(--f-head);white-space:nowrap;
+}
+.cr-options .cr-framing:is(:hover,:focus-visible) {background:#1d4847;color:#fff2d7}
+@media(pointer:coarse) { .cr-options button { min-height:44px } }
 @media(max-aspect-ratio: 1/1) {
   .playing3d .ts { background:linear-gradient(0deg,#f8efdf 0%,#efe3cff0 45%,transparent 74%); }
 }
