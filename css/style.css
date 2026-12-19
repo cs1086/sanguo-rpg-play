@@ -1003,6 +1003,14 @@ img.icon16 { width: 32px; height: 32px; image-rendering: pixelated; flex: none; 
 .bd-mrow.locked { opacity: .6; }
 .bd-mrow.locked svg { color: var(--paper-3); }
 
+@media (max-width: 720px) {
+  .music-list { display:grid; grid-template-columns:repeat(7,1fr); margin-top:1vh; }
+  .music-list button { min-height:36px; }
+}
+@media (min-width:721px) {
+  .music-list { width:min(94vw,720px); }
+}
+
 
 .atlas {
   --at-gold: #cfa565;
